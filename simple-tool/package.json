@@ -1,0 +1,20 @@
+{
+  "name": "simple-cli-tool",
+  "version": "0.1.0",
+  "description": "A simple command line tool",
+  "bin": {
+    "simple-tool": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js"
+  },
+  "keywords": [
+    "cli",
+    "tool"
+  ],
+  "author": "CLI Team",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^11.1.0"
+  }
+}

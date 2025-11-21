@@ -1,0 +1,28 @@
+{
+  "name": "@workspace/utils",
+  "version": "1.2.3",
+  "description": "Common utility functions",
+  "main": "lib/index.js",
+  "scripts": {
+    "build": "babel src -d lib",
+    "test": "jest",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "utilities",
+    "helpers",
+    "common"
+  ],
+  "author": "Utils Team",
+  "license": "MIT",
+  "dependencies": {
+    "date-fns": "^2.30.0",
+    "validator": "^13.11.0",
+    "nanoid": "^5.0.2"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.23.0",
+    "@babel/core": "^7.23.2",
+    "@babel/preset-env": "^7.23.2"
+  }
+}
